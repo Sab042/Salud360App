@@ -3,6 +3,7 @@ package domain;
 import java.util.Date;
 
 public class Professional extends Person {
+
     // Attributes
     private int professionalCard;
     private String medicalSpeciality;
@@ -70,7 +71,7 @@ public class Professional extends Person {
         this.role = role;
     }
 
-    // Methods (CRUD Stubs)
+    // Methods
     @Override
     public void create() {
         super.create();
