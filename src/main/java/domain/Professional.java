@@ -3,11 +3,17 @@ package domain;
 import java.util.Date;
 
 public class Professional extends Person {
-    private int  professionalCard;
+    // Attributes
+    private int professionalCard;
     private String medicalSpeciality;
     private String medicalAgenda;
     private String role;
-// constructor
+
+    // Constructors
+    public Professional() {
+        super();
+    }
+
     public Professional(int professionalCard, String medicalSpeciality, String medicalAgenda, String role) {
         this.professionalCard = professionalCard;
         this.medicalSpeciality = medicalSpeciality;
@@ -30,7 +36,8 @@ public class Professional extends Person {
         this.medicalAgenda = medicalAgenda;
         this.role = role;
     }
-// getter and setter
+
+    // Getters and Setters
     public int getProfessionalCard() {
         return professionalCard;
     }
@@ -61,5 +68,31 @@ public class Professional extends Person {
 
     public void setRole(String role) {
         this.role = role;
+    }
+
+    // Methods (CRUD Stubs)
+    @Override
+    public void create() {
+        super.create();
+    }
+
+    @Override
+    public void selectById(int id) {
+        super.selectById(id);
+    }
+
+    @Override
+    public void selectAll() {
+        super.selectAll();
+    }
+
+    @Override
+    public void update() {
+        super.update();
+    }
+
+    @Override
+    public void delete(int id) {
+        super.delete(id);
     }
 }
