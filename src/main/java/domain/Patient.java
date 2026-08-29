@@ -1,58 +1,75 @@
 package domain;
 
-public class Patient extends domain.Person {
- private String role;
- private String diagnostic;
- private Integer medicalRecordNumber;
+import java.util.Date;
 
- //Getters
+public class Patient extends Person {
 
+    // Atributos
+    private String role;
+    private String diagnostic;
+    private Integer medicalRecordNumber;
+
+    // Constructores
+    public Patient() {
+        super();
+    }
+
+    // Constructor completo (combina los atributos de Person + Patient)
+    public Patient(int id, String docType, String name, String lastName, String phone, String email, String address, String password, String user, Date birthDate, String role, String diagnostic, Integer medicalRecordNumber) {
+        super(id, docType, name, lastName, phone, email, address, password, user, birthDate);
+        this.role = role;
+        this.diagnostic = diagnostic;
+        this.medicalRecordNumber = medicalRecordNumber;
+    }
+
+    // Getters y Setters
     public String getRole() {
         return role;
+    }
+
+    public void setRole(String role) {
+        this.role = role;
     }
 
     public String getDiagnostic() {
         return diagnostic;
     }
 
-    public Integer getMedicalRecordNumber() {
-        return medicalRecordNumber;
-    }
-    //Setters
-
-    public void setRole(String role) {
-        this.role = role;
-    }
-
     public void setDiagnostic(String diagnostic) {
         this.diagnostic = diagnostic;
+    }
+
+    public Integer getMedicalRecordNumber() {
+        return medicalRecordNumber;
     }
 
     public void setMedicalRecordNumber(Integer medicalRecordNumber) {
         this.medicalRecordNumber = medicalRecordNumber;
     }
-    //Metodo vacio sin argumentos
 
+    // Métodos sobrescritos (CRUD)
     @Override
     public void create() {
         super.create();
     }
-    //Metodo vacio con argumentos
 
-    public void selectById(int id){
-
+    @Override
+    public void selectById(int id) {
+        super.selectById(id);
     }
 
-    public void selectAll(){
-
+    @Override
+    public void selectAll() {
+        super.selectAll();
     }
 
-    public void update(){
-
+    @Override
+    public void update() {
+        super.update();
     }
 
-    public void delete(int id ){
-
+    @Override
+    public void delete(int id) {
+        super.delete(id);
     }
-
 }
