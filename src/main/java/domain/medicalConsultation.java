@@ -61,7 +61,7 @@ public class medicalConsultation {
         this.idDiagnostic = idDiagnostic;
     }
 
-    // Methods (CRUD Stubs)
+    // Methods
     public void create() {
     }
 
