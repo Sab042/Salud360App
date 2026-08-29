@@ -1,4 +1,4 @@
-package app.domain;
+package domain;
 
 import java.util.Date;
 
@@ -15,19 +15,16 @@ public class Person {
     private String user;
     private Date birthDate;
 
-
-    // Constructores
-
-    public Person(){
-
+    // Constructors
+    public Person() {
     }
 
-    public Person(String name, String email){
+    public Person(String name, String email) {
         this.name = name;
         this.email = email;
     }
 
-    public Person(int id, String docType, String name, String lastName, String phone, String email, String address, String password, Date birthDate) {
+    public Person(int id, String docType, String name, String lastName, String phone, String email, String address, String password, String user, Date birthDate) {
         this.id = id;
         this.docType = docType;
         this.name = name;
@@ -36,12 +33,11 @@ public class Person {
         this.email = email;
         this.address = address;
         this.password = password;
-
+        this.user = user;
         this.birthDate = birthDate;
     }
 
-    //Getter and Setters
-
+    // Getters and Setters
     public int getId() {
         return id;
     }
@@ -123,29 +119,18 @@ public class Person {
     }
 
     // Methods
-
-    // Metodo vacio sin argumentos
-    public void create(){
-
+    public void create() {
     }
 
-    // Metodo vacio con argumentos
-
-    public void selectById(int id){
-
+    public void selectById(int id) {
     }
 
-    public void selectAll(){
-
+    public void selectAll() {
     }
 
-    public void update(){
-
+    public void update() {
     }
 
-    public void delete(int id ){
-
+    public void delete(int id) {
     }
-
-
 }
