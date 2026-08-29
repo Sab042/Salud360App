@@ -2,7 +2,7 @@ package domain;
 
 import java.util.Date;
 
-public class Patient extends Person {
+public class Patient extends User {
 
     // Atributos
     private String role;

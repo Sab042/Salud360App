@@ -2,7 +2,7 @@ package domain;
 
 import java.util.Date;
 
-public class Person {
+public class User {
     // Attributes
     private int id;
     private String docType;
@@ -16,15 +16,15 @@ public class Person {
     private Date birthDate;
 
     // Constructors
-    public Person() {
+    public User() {
     }
 
-    public Person(String name, String email) {
+    public User(String name, String email) {
         this.name = name;
         this.email = email;
     }
 
-    public Person(int id, String docType, String name, String lastName, String phone, String email, String address, String password, String user, Date birthDate) {
+    public User(int id, String docType, String name, String lastName, String phone, String email, String address, String password, String user, Date birthDate) {
         this.id = id;
         this.docType = docType;
         this.name = name;

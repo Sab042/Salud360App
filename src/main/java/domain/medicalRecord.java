@@ -1,6 +1,6 @@
 package domain;
 
-public class medicalRecord extends Person {
+public class medicalRecord extends User {
 
     // Attributes
     private int idHc;

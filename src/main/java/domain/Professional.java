@@ -2,7 +2,7 @@ package domain;
 
 import java.util.Date;
 
-public class Professional extends Person {
+public class Professional extends User {
 
     // Attributes
     private int professionalCard;
